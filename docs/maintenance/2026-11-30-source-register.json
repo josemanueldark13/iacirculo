@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "created_at": "2026-11-30",
+  "scope": "CÍRCULO IA institucional; fuentes de contexto legislativo y normativa de Tucumán",
+  "note": "Este registro documenta fuentes consultadas y límites de verificación. No implica que estén ingeridas en el RAG activo.",
+  "records": [
+    {
+      "id": "constitucion-tucuman-2006",
+      "level": "N1",
+      "title": "Constitución de la Provincia de Tucumán",
+      "issuing_body": "Gobierno de Tucumán / Honorable Legislatura",
+      "url": "https://leyesydecretostucuman.gob.ar/uploads/leyes_decretos/pdf_files/leyes/L-0-06062006.pdf",
+      "source_type": "normativa_primaria",
+      "consulted_at": "2026-11-30",
+      "verification_status": "texto_consultado",
+      "locator": "Art. 44, Sección III, Capítulo Primero, Poder Legislativo",
+      "supports": "Texto constitucional provincial y composición del Poder Legislativo según la versión publicada en 2006.",
+      "limitations": "No se verificó en esta ejecución si existen reformas posteriores que deban incorporarse a una versión consolidada."
+    },
+    {
+      "id": "historia-poder-legislativo-tucuman",
+      "level": "N1",
+      "title": "Historia del Poder Legislativo",
+      "issuing_body": "Honorable Legislatura de Tucumán",
+      "url": "https://app2.legislaturadetucuman.gob.ar/conoce_hist",
+      "source_type": "reseña_institucional_oficial",
+      "consulted_at": "2026-11-30",
+      "verification_status": "pagina_oficial_consultada",
+      "locator": "Apartado «Honorable Legislatura», referencias a la reforma de 1990 y a la modificación de 2006.",
+      "supports": "Contexto institucional sobre la reorganización unicameral de 1990 y la composición posterior.",
+      "limitations": "Es una reseña institucional; no reemplaza el texto de la Constitución de 1990 ni un acto normativo."
+    },
+    {
+      "id": "ley-8240-digesto-2009",
+      "level": "N1",
+      "title": "Ley Provincial 8240 — Digesto Jurídico de Tucumán",
+      "issuing_body": "Honorable Legislatura de Tucumán / Gobierno de Tucumán",
+      "url": "https://leyesydecretostucuman.gob.ar/uploads/leyes_decretos/pdf_files/leyes/L-8240-30122009.pdf",
+      "source_type": "normativa_primaria",
+      "consulted_at": "2026-11-30",
+      "verification_status": "texto_consultado_con_alcance_historico",
+      "locator": "Art. 4 y Anexo III («Leyes y normas generales vigentes»); la tabla incluye el número 6333.",
+      "supports": "La Ley 6333 estaba incluida en la nómina de leyes generales/normas vigentes establecida por la Ley 8240 en 2009.",
+      "limitations": "No certifica por sí sola el estado normativo de Ley 6333 al 30/11/2026."
+    },
+    {
+      "id": "diario-sesiones-2021-proyecto-247-pl-18",
+      "level": "N1",
+      "title": "Diario de Sesiones de la Honorable Legislatura, 25 de marzo de 2021",
+      "issuing_body": "Honorable Legislatura de Tucumán",
+      "url": "https://legislaturadetucuman.gob.ar/pdfs/sesiones/diariosesion/2021-03-25.pdf",
+      "source_type": "documento_parlamentario_primario",
+      "consulted_at": "2026-11-30",
+      "verification_status": "pasaje_consultado",
+      "locator": "Página impresa 224, proyecto 247-PL-18; asunto entrado II-20.",
+      "supports": "El proyecto propone modificar la Ley 6333 y la identifica como «Creación del Círculo de Legisladores de la Provincia de Tucumán».",
+      "limitations": "El registro del proyecto no acredita su sanción ni el texto vigente de la ley modificada."
+    },
+    {
+      "id": "registro-oficial-leyes-decretos-tucuman",
+      "level": "N1",
+      "title": "Registro Oficial de Leyes y Decretos — Consulta de Normas",
+      "issuing_body": "Secretaría General de la Gobernación, Gobierno de Tucumán",
+      "url": "https://leyesydecretostucuman.gob.ar/leyes",
+      "source_type": "registro_oficial",
+      "consulted_at": "2026-11-30",
+      "verification_status": "portal_oficial_localizado; consulta_especifica_pendiente",
+      "locator": "Formulario de consulta por tipo, palabras clave, número de ley, número de decreto y año.",
+      "supports": "Canal oficial para localizar el texto y los datos registrales de normas provinciales.",
+      "limitations": "No se obtuvo en esta ejecución el resultado específico de Ley 6333 ni de Decreto 2149."
+    },
+    {
+      "id": "direccion-san-lorenzo-247-nota-2003",
+      "level": "N3",
+      "title": "En pocas palabras — Cita de ex legisladores del NOA",
+      "issuing_body": "La Gaceta",
+      "url": "https://www.lagaceta.com.ar/nota/46001/politica/pocas-palabras.html",
+      "source_type": "prensa",
+      "consulted_at": "2026-11-30",
+      "verification_status": "nota_historica_consultada",
+      "locator": "Apartado «Cita de ex legisladores del NOA».",
+      "supports": "La nota de 18/07/2003 menciona una reunión en la sede del Círculo, San Lorenzo 247.",
+      "limitations": "Dato histórico de 2003; no acredita el domicilio actual. No usar como única fuente para responder ubicación vigente."
+    }
+  ],
+  "pending_primary_sources": [
+    {
+      "subject": "Ley Provincial 6333 — texto íntegro y modificaciones",
+      "required_evidence": "Texto oficial y constancia de vigencia consolidada al 30/11/2026."
+    },
+    {
+      "subject": "Decreto 2149, presuntamente del 02/11/1982",
+      "required_evidence": "Copia del acto, organismo emisor, fecha, objeto y publicación/registro oficial."
+    },
+    {
+      "subject": "Fecha institucional 24/10/1991",
+      "required_evidence": "Acta constitutiva, resolución, estatuto, registro o documento institucional primario."
+    },
+    {
+      "subject": "Autoridades y sede actuales",
+      "required_evidence": "Acta vigente de designación y constancia institucional actual de domicilio/contacto."
+    }
+  ]
+}
