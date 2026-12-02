@@ -478,7 +478,7 @@
         cuerpo: [
           "En 1816, con Fernando VII restaurado en el trono español y los ejércitos patriotas derrotados en Sipe-Sipe, Tucumán fue elegida sede del Congreso General Constituyente por su equidistancia geográfica y su probada lealtad tras la Batalla de Tucumán de 1812.",
           "Desde la perspectiva historiográfica local, la gesta de julio de 1816 no fue solo un acto jurídico abstracto: exigió una movilización económica extraordinaria de una provincia de apenas 45.000 habitantes que venía sosteniendo al Ejército del Norte mediante empréstitos forzosos, entrega de ganado, suelas y talleres de maestranza.",
-          "El 9 de julio de 1816, en la casa cedida por Francisca Bazán de Laguna —y con muebles prestados por las familias vecinas ante la austeridad de los fondos públicos—, los diputados proclamaron la ruptura definitiva con la monarquía española y toda otra dominación extranjera."
+          "El 9 de julio de 1816, en la casa cedida por Francisca Bazán de Laguna —y con muebles prestados por las familias vecinas ante la austeridad de los fondos públicos—, los diputados proclamaron la independencia de los reyes de España y su metrópoli; el 19 de julio se agregó al juramento «y de toda otra dominación extranjera»."
         ],
         economia: "Economía de guerra: reconversión de los talleres artesanales y curtiembres tucumanas para fabricar monturas, correajes, calzado y pólvora para el Ejército Auxiliar del Perú, sufriendo la pérdida temporal del mercado altoperuano.",
         fuentes: [
@@ -841,9 +841,13 @@
 
       HITOS_TUCUMAN.forEach((hito, idx) => {
         let puntaje = 0;
-        hito.keywords.forEach((kw) => {
-          const kwNorm = kw.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-          if (qNorm.includes(kwNorm)) puntaje += 2;
+        const claves = new Set(hito.keywords.map((kw) =>
+          kw.normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+        ));
+        claves.forEach((kw) => {
+          if (new RegExp(`\\b${kw}\\b`).test(qNorm)) {
+            puntaje += (kw === 'traslado' || kw === 'mudanza') ? 4 : 2;
+          }
         });
         if (qNorm.includes(hito.anio.toLowerCase())) puntaje += 3;
         if (puntaje > maxPuntaje) {
