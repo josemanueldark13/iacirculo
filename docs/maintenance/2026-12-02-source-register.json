@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "created_at": "2026-12-02",
+  "scope": "CÍRCULO IA institucional; fuentes oficiales para recuperar normativa provincial y verificar la identificación de Ley 6333 y del Decreto 2149 histórico.",
+  "note": "La presencia de un portal o una publicación en este registro no significa que el documento histórico buscado haya sido recuperado ni que la fuente esté incorporada al RAG activo. Se distingue el portal consultado, el pasaje documental comprobado y la coincidencia numérica no pertinente.",
+  "records": [
+    {
+      "id": "registro-oficial-leyes-decretos-consulta-2026-12-02",
+      "level": "N1",
+      "title": "Registro Oficial de Leyes y Decretos - Consulta de Normas",
+      "issuing_body": "Secretaría General de la Gobernación, Gobierno de Tucumán",
+      "url": "https://leyesydecretostucuman.gob.ar/leyes",
+      "source_type": "registro_oficial_normativo",
+      "consulted_at": "2026-12-02",
+      "verification_status": "formulario_oficial_consultado; consulta_especifica_no_ejecutada",
+      "locator": "Formulario visible con campos Tipo, Palabras Claves, Número Ley, Número Decreto, Año y Número de Expediente.",
+      "supports": "Canal oficial para localizar leyes y decretos provinciales mediante número, año, tipo y palabras clave.",
+      "limitations": "No se envió el formulario ni se recuperó un asiento específico de Ley 6333 o Decreto 2149 en esta ejecución."
+    },
+    {
+      "id": "boletin-oficial-digital-tucuman-portal-2026-12-02",
+      "level": "N1",
+      "title": "Boletín Oficial Digital de la Provincia de Tucumán",
+      "issuing_body": "Gobierno de Tucumán",
+      "url": "https://boletin.tucuman.gob.ar/",
+      "source_type": "portal_oficial_de_publicacion",
+      "publication_date": "2026-12-01",
+      "consulted_at": "2026-12-02",
+      "verification_status": "portal_oficial_consultado",
+      "locator": "Portada: declaración de validez jurídica conforme Ley 8927; último boletín visible n.º 31.334 del 01/12/2026; accesos a biblioteca de boletines y búsqueda de publicaciones.",
+      "supports": "Canal oficial para localizar publicaciones provinciales y comprobar la autenticidad de ediciones digitales.",
+      "limitations": "No se localizó el ejemplar de noviembre de 1982 ni el acto específico atribuido al Decreto 2149 del 02/11/1982."
+    },
+    {
+      "id": "diario-sesiones-2021-proyecto-247-pl-18-revalidado",
+      "level": "N1",
+      "title": "Diario de Sesiones de la Honorable Legislatura, 25 de marzo de 2021",
+      "issuing_body": "Honorable Legislatura de Tucumán",
+      "url": "https://legislaturadetucuman.gob.ar/pdfs/sesiones/diariosesion/2021-03-25.pdf#page=118",
+      "source_type": "documento_parlamentario_primario",
+      "publication_date": "2021-03-25",
+      "consulted_at": "2026-12-02",
+      "verification_status": "pasaje_oficial_reconsultado",
+      "locator": "Página impresa 224, asunto entrado II-20: proyecto 247-PL-18, presentado como propuesta de modificación de la Ley 6333, denominada «Creación del Círculo de Legisladores de la Provincia de Tucumán». El diario indica que el proyecto fue publicado en el Diario de Sesiones n.º 10 del 16/08/2018.",
+      "supports": "Identificación oficial de la Ley 6333 como norma de creación del Círculo y constancia de un proyecto posterior de modificación.",
+      "limitations": "No es el texto íntegro de la Ley 6333, no acredita la sanción del proyecto 247-PL-18 ni certifica el estado consolidado vigente."
+    },
+    {
+      "id": "decreto-2149-1-fe-2026-coincidencia-numerica-no-pertinente",
+      "level": "N1",
+      "title": "Decreto n.º 2.149/1 (FE), del 09/09/2026",
+      "issuing_body": "Gobierno de Tucumán; Boletín Oficial de la Provincia",
+      "url": "https://boletin.tucuman.gob.ar/Aviso/Detalle/633006/2",
+      "source_type": "publicacion_oficial_no_coincidente",
+      "publication_date": "2026-10-01",
+      "consulted_at": "2026-12-02",
+      "verification_status": "aviso_oficial_consultado; no_coincide_con_acto_1982",
+      "locator": "Boletín n.º 31.294, aviso n.º 275.046; Decreto 2149/1 (FE), del 09/09/2026; asunto: licencia anual ordinaria de la Fiscal de Estado.",
+      "supports": "Demuestra que el número 2149 se reutiliza con serie y fecha; la búsqueda del acto histórico requiere identificar año, serie, organismo emisor y fecha.",
+      "limitations": "Es un acto distinto de 2026. No acredita ni contradice el Decreto 2149 que el corpus atribuye al 02/11/1982."
+    }
+  ],
+  "pending_primary_sources": [
+    {
+      "subject": "Ley Provincial 6333 - texto íntegro y modificaciones",
+      "required_evidence": "Copia oficial del texto, actos modificatorios y estado consolidado vigente a la fecha de consulta.",
+      "status": "pendiente"
+    },
+    {
+      "subject": "Decreto 2149 que el corpus atribuye al 02/11/1982",
+      "required_evidence": "Copia del acto, serie o sufijo, organismo emisor, fecha, objeto y publicación o asiento registral oficial.",
+      "status": "pendiente"
+    },
+    {
+      "subject": "Fecha institucional 24/10/1991",
+      "required_evidence": "Acta constitutiva, estatuto, resolución o constancia registral primaria que permita determinar qué hecho institucional representa esa fecha.",
+      "status": "pendiente"
+    },
+    {
+      "subject": "Autoridades posteriores al calendario electoral de septiembre de 2026",
+      "required_evidence": "Acta de escrutinio, proclamación, asunción o publicación institucional posterior al proceso electoral.",
+      "status": "pendiente"
+    },
+    {
+      "subject": "Domicilio registral vigente",
+      "required_evidence": "Constancia institucional o registral posterior que confirme la sede actual; las referencias a San Lorenzo 226 y 247 no deben mezclarse ni actualizarse por inferencia.",
+      "status": "pendiente"
+    }
+  ],
+  "secondary_bibliography": {
+    "new_records_added": 0,
+    "note": "No se incorporó bibliografía secundaria N2 nueva en esta ejecución. Se priorizaron los registros oficiales necesarios para resolver lagunas primarias."
+  }
+}
