@@ -1,0 +1,40 @@
+name: AXIAL Flow Metrics - CI
+
+on:
+  pull_request:
+    branches:
+      - main
+    paths:
+      - "services/messengerTelemetry.js"
+      - "services/redisEventQueue.js"
+      - "services/messengerSend.js"
+      - "services/messengerWorker.js"
+      - "routes/messenger.js"
+      - "routes/guerrillaAxialPipelines.js"
+      - "tests/axial-flow-metrics.test.js"
+      - "package.json"
+      - "package-lock.json"
+      - ".github/workflows/axial-flow-metrics.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run full test suite
+        run: npm test
