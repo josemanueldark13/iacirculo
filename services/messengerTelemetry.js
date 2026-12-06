@@ -84,11 +84,12 @@ async function recordFlowMetric(metric, amount = 1) {
 
 /** Fire-and-forget wrapper. Metrics failures never block message delivery. */
 function trackFlowMetric(metric, amount = 1) {
-    void recordFlowMetric(metric, amount).catch(error => {
+    return recordFlowMetric(metric, amount).catch(error => {
         console.warn('[AXIAL METRICS] No se pudo registrar el contador.', {
             metric,
             reason: error.message
         });
+        return { recorded: false, reason: 'redis_error' };
     });
 }
 
@@ -119,10 +120,11 @@ async function recordQueueSnapshot(queue) {
 }
 
 function trackQueueSnapshot(queue) {
-    void recordQueueSnapshot(queue).catch(error => {
+    return recordQueueSnapshot(queue).catch(error => {
         console.warn('[AXIAL METRICS] No se pudo actualizar el estado de cola.', {
             reason: error.message
         });
+        return { recorded: false, reason: 'redis_error' };
     });
 }
 
