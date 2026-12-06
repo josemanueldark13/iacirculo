@@ -6,6 +6,7 @@ const circuloIA = require("../knowledge/agents/circuloIA");
 const kernel = require("../Kernels/kernel");
 const messengerSend = require("../services/messengerSend");
 const queue = require("../services/redisEventQueue");
+const { trackFlowMetric } = require("../services/messengerTelemetry");
 
 function envFirst(...names) {
     for (const name of names) {
@@ -207,11 +208,15 @@ function parseAndNormalizeEvent(event) {
 
 router.post("/", async (req, res) => {
     if (!verifySignature(req)) {
+        trackFlowMetric('webhook_signature_rejected_total');
         console.warn("[Messenger] Firma inválida o ausente; evento rechazado.");
         return res.sendStatus(403);
     }
 
+    trackFlowMetric('webhook_verified_requests_total');
+
     if (req.body?.object !== "page") {
+        trackFlowMetric('webhook_unsupported_object_total');
         return res.sendStatus(404);
     }
 
@@ -219,6 +224,12 @@ router.post("/", async (req, res) => {
     const events = entries.flatMap(entry =>
         Array.isArray(entry.messaging) ? entry.messaging : []
     );
+
+    trackFlowMetric('meta_events_received_total', events.length);
+    const normalizedCount = events.reduce((count, event) =>
+        count + (parseAndNormalizeEvent(event) ? 1 : 0), 0
+    );
+    trackFlowMetric('events_normalized_total', normalizedCount);
 
     console.log("[Messenger] Webhook recibido:", {
         entries: entries.length,
@@ -232,6 +243,7 @@ router.post("/", async (req, res) => {
         // Sin credenciales Upstash, mantenemos el recorrido síncrono anterior.
         // Así el despliegue del código no interrumpe Messenger antes de configurar Redis.
         if (!queue.isConfigured()) {
+            trackFlowMetric('sync_fallback_requests_total');
             for (const event of events) {
                 const normalized = parseAndNormalizeEvent(event);
                 if (!normalized) continue;
@@ -247,6 +259,7 @@ router.post("/", async (req, res) => {
                         : buildResponse(decision?.pregunta || pregunta, decision);
                 }
                 await messengerSend.sendMessage(senderId, respuesta);
+                trackFlowMetric('sync_processed_total');
             }
             console.warn("[Messenger] Redis no configurado; se utilizó el recorrido síncrono de respaldo.");
             return res.sendStatus(200);
@@ -259,6 +272,7 @@ router.post("/", async (req, res) => {
             await queue.enqueue(event);
             queued++;
         }
+        if (queued > 0) trackFlowMetric('events_enqueued_total', queued);
 
         console.log("[Messenger] Eventos depositados en Guerrilla Axial Pipeline:", {
             received: events.length,
@@ -273,6 +287,7 @@ router.post("/", async (req, res) => {
 
         return res.sendStatus(200);
     } catch (error) {
+        trackFlowMetric('webhook_processing_failures_total');
         console.error("[Messenger] No se pudo procesar o depositar el evento:", error.message);
         return res.sendStatus(503);
     }
