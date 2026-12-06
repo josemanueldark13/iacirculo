@@ -24,6 +24,7 @@ function metricsAuthorized(req) {
 
 // Métricas agregadas; no devuelve mensajes, destinatarios ni payloads.
 router.get('/metrics', async (req, res) => {
+    res.set('Cache-Control', 'no-store');
     if (!metricsAuthorized(req)) return res.sendStatus(401);
 
     try {
