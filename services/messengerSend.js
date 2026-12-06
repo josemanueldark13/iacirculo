@@ -1,6 +1,6 @@
 'use strict';
 
-const { recordRateLimitTelemetry } = require('./messengerTelemetry');
+const { recordRateLimitTelemetry, trackFlowMetric } = require('./messengerTelemetry');
 
 const PAGE_ACCESS_TOKEN = () =>
     process.env.FACEBOOK_PAGE_ACCESS_TOKEN?.trim() ||
@@ -88,8 +88,11 @@ async function sendMessage(recipientId, messageContent, maxRetries = 3, initialD
             });
         } catch (error) {
             if (attempt === maxRetries) {
+                trackFlowMetric('messenger_send_failed_total');
                 throw new Error(`Falló la conexión con Messenger Send API tras ${attempt} intento(s): ${error.message}`);
             }
+
+            trackFlowMetric('messenger_retry_attempts_total');
 
             const delay = backoffDelay(attempt, initialDelayMs);
             console.warn('[MESSENGER SEND] Fallo de red; se reintentará.', {
@@ -110,6 +113,7 @@ async function sendMessage(recipientId, messageContent, maxRetries = 3, initialD
         }
 
         if (response.ok) {
+            trackFlowMetric('messenger_send_success_total');
             console.log('[MESSENGER SEND] Mensaje enviado.', {
                 recipient_present: true,
                 attempt,
@@ -122,11 +126,13 @@ async function sendMessage(recipientId, messageContent, maxRetries = 3, initialD
             (response.status >= 500 && response.status <= 599);
 
         if (!retryable || attempt === maxRetries) {
+            trackFlowMetric('messenger_send_failed_total');
             const detail = data?.error?.message || data?.message || `HTTP ${response.status}`;
             throw new Error(`Messenger Send API rechazó el envío (HTTP ${response.status}): ${detail}`);
         }
 
         // Telemetría auxiliar: nunca bloquea el envío ni altera el ciclo de reintentos.
+        trackFlowMetric('messenger_retry_attempts_total');
         recordRateLimitTelemetry(response.status, recipientId, attempt, maxRetries);
 
         const delay = backoffDelay(attempt, initialDelayMs, retryAfterMs(response));
