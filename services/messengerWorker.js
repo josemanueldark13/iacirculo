@@ -4,6 +4,7 @@ const express = require('express');
 const kernel = require('../Kernels/kernel');
 const messengerSend = require('./messengerSend');
 const queue = require('./redisEventQueue');
+const { trackFlowMetric, trackQueueSnapshot } = require('./messengerTelemetry');
 const {
     buildResponse,
     parseAndNormalizeEvent
@@ -36,6 +37,7 @@ async function processBatch(requestedBatch = MAX_BATCH) {
         const claimed = await queue.claim();
         if (!claimed) break;
         summary.claimed++;
+        trackFlowMetric('worker_claimed_total');
 
         const { payload, job } = claimed;
         try {
@@ -43,6 +45,7 @@ async function processBatch(requestedBatch = MAX_BATCH) {
             if (!normalized) {
                 await queue.acknowledge(payload);
                 summary.ignored++;
+                trackFlowMetric('worker_ignored_total');
                 continue;
             }
 
@@ -61,10 +64,17 @@ async function processBatch(requestedBatch = MAX_BATCH) {
             await messengerSend.sendMessage(senderId, respuesta);
             await queue.acknowledge(payload);
             summary.processed++;
+            trackFlowMetric('worker_processed_total');
         } catch (error) {
+            trackFlowMetric('worker_failed_total');
             const outcome = await queue.retry(payload, job);
-            if (outcome.deadLetter) summary.deadLetter++;
-            else summary.retried++;
+            if (outcome.deadLetter) {
+                summary.deadLetter++;
+                trackFlowMetric('worker_dead_letter_total');
+            } else {
+                summary.retried++;
+                trackFlowMetric('worker_retried_total');
+            }
             console.error('[AXIAL WORKER] Falló un evento:', {
                 job_id: job.id,
                 attempts: outcome.attempts,
@@ -74,6 +84,7 @@ async function processBatch(requestedBatch = MAX_BATCH) {
     }
 
     summary.queue = await queue.lengths();
+    trackQueueSnapshot(summary.queue);
     return summary;
 }
 
