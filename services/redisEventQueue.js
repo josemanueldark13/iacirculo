@@ -14,15 +14,28 @@
 const { Redis } = require('@upstash/redis');
 const { randomUUID } = require('crypto');
 
+function redisCredentials() {
+    return {
+        url: process.env.UPSTASH_REDIS_REST_URL?.trim() ||
+            process.env.KV_REST_API_URL?.trim() || null,
+        token: process.env.UPSTASH_REDIS_REST_TOKEN?.trim() ||
+            process.env.KV_REST_API_TOKEN?.trim() || null
+    };
+}
 function isConfigured() {
-    return Boolean(
-        process.env.UPSTASH_REDIS_REST_URL?.trim() &&
-        process.env.UPSTASH_REDIS_REST_TOKEN?.trim()
-    );
+    const credentials = redisCredentials();
+    return Boolean(credentials.url && credentials.token);
 }
 function getRedis() {
-    if (!isConfigured()) throw new Error('Faltan UPSTASH_REDIS_REST_URL y UPSTASH_REDIS_REST_TOKEN.');
-    return Redis.fromEnv();
+    const credentials = redisCredentials();
+    if (!credentials.url || !credentials.token) {
+        throw new Error('Faltan las credenciales REST de Upstash Redis.');
+    }
+    return new Redis({
+        url: credentials.url,
+        token: credentials.token,
+        enableTelemetry: false
+    });
 }
 const PREFIX = process.env.AXIAL_QUEUE_PREFIX || 'axial:messenger';
 const PENDING = `${PREFIX}:pending`;
