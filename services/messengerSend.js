@@ -88,11 +88,11 @@ async function sendMessage(recipientId, messageContent, maxRetries = 3, initialD
             });
         } catch (error) {
             if (attempt === maxRetries) {
-                trackFlowMetric('messenger_send_failed_total');
+                await trackFlowMetric('messenger_send_failed_total');
                 throw new Error(`Falló la conexión con Messenger Send API tras ${attempt} intento(s): ${error.message}`);
             }
 
-            trackFlowMetric('messenger_retry_attempts_total');
+            await trackFlowMetric('messenger_retry_attempts_total');
 
             const delay = backoffDelay(attempt, initialDelayMs);
             console.warn('[MESSENGER SEND] Fallo de red; se reintentará.', {
@@ -113,7 +113,7 @@ async function sendMessage(recipientId, messageContent, maxRetries = 3, initialD
         }
 
         if (response.ok) {
-            trackFlowMetric('messenger_send_success_total');
+            await trackFlowMetric('messenger_send_success_total');
             console.log('[MESSENGER SEND] Mensaje enviado.', {
                 recipient_present: true,
                 attempt,
