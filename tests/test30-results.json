@@ -1,0 +1,371 @@
+[
+  {
+    "n": 1,
+    "pregunta": "¿Cuándo se creó el Círculo de Ex Legisladores Provinciales de Tucumán?",
+    "estado": "aceptada",
+    "confianza": 0.65,
+    "modulos_rag": [
+      "oficial"
+    ],
+    "modulo_prioritario": "oficial",
+    "requiere_fuente_externa": false,
+    "respuesta": "CÍRCULO IA\n\nSegún la documentación institucional disponible, el origen institucional está documentado mediante el Decreto Nº 2.149, de fecha 2 de noviembre de 1982, referido a la Asociación Civil Círculo de Ex Legisladores Provinciales de Tucumán.\n\nFuente documental:\nCreación y reconocimiento institucional"
+  },
+  {
+    "n": 2,
+    "pregunta": "¿Qué decreto dio origen al Círculo de Ex Legisladores Provinciales de Tucumán?",
+    "estado": "aceptada",
+    "confianza": 0.65,
+    "modulos_rag": [
+      "oficial"
+    ],
+    "modulo_prioritario": "oficial",
+    "requiere_fuente_externa": false,
+    "respuesta": "CÍRCULO IA\n\nSegún la documentación institucional disponible:\n\nLa Ley Provincial Nº 6.333 es la norma identificada por la Honorable Legislatura de Tucumán como 'Creación del Círculo de Legisladores de la Provincia de Tucumán'. La propia Legislatura registra proyectos posteriores destinados a modificar esta ley. Para evitar inventar o atribuir artículos no verificados, CÍRCULO IA debe identificar correctamente la norma, explicar que se trata de la ley de creación del Círculo y, cuando se requiera el articulado literal, remitir a la fuente oficial de la Legislatura. Fuente oficial de referencia: Diario de Sesiones de la Honorable Legislatura de Tucumán, donde se registra el Proyecto N° 247-PL-18 como modificación de la Ley N° 6333 — Creación del Círculo de Legisladores de la Provincia de Tucumán.\n\nFuente documental:\nLey Provincial Nº 6.333 — Creación del Círculo de Legisladores de la Provincia de Tucumán"
+  },
+  {
+    "n": 3,
+    "pregunta": "¿De qué fecha es el Decreto Nº 2.149 relacionado con la creación del Círculo?",
+    "estado": "aceptada",
+    "confianza": 0.63,
+    "modulos_rag": [
+      "oficial"
+    ],
+    "modulo_prioritario": "oficial",
+    "requiere_fuente_externa": false,
+    "respuesta": "CÍRCULO IA\n\nSegún la documentación institucional disponible:\n\nLa Ley Provincial Nº 6.333 es la norma identificada por la Honorable Legislatura de Tucumán como 'Creación del Círculo de Legisladores de la Provincia de Tucumán'. La propia Legislatura registra proyectos posteriores destinados a modificar esta ley. Para evitar inventar o atribuir artículos no verificados, CÍRCULO IA debe identificar correctamente la norma, explicar que se trata de la ley de creación del Círculo y, cuando se requiera el articulado literal, remitir a la fuente oficial de la Legislatura. Fuente oficial de referencia: Diario de Sesiones de la Honorable Legislatura de Tucumán, donde se registra el Proyecto N° 247-PL-18 como modificación de la Ley N° 6333 — Creación del Círculo de Legisladores de la Provincia de Tucumán.\n\nFuente documental:\nLey Provincial Nº 6.333 — Creación del Círculo de Legisladores de la Provincia de Tucumán"
+  },
+  {
+    "n": 4,
+    "pregunta": "¿Cuál fue el motivo o finalidad de la creación del Círculo?",
+    "estado": "aceptada",
+    "confianza": 0.55,
+    "modulos_rag": [
+      "oficial"
+    ],
+    "modulo_prioritario": "oficial",
+    "requiere_fuente_externa": false,
+    "respuesta": "CÍRCULO IA\n\nSegún la documentación institucional disponible:\n\nLa Ley Provincial Nº 6.333 es la norma identificada por la Honorable Legislatura de Tucumán como 'Creación del Círculo de Legisladores de la Provincia de Tucumán'. La propia Legislatura registra proyectos posteriores destinados a modificar esta ley. Para evitar inventar o atribuir artículos no verificados, CÍRCULO IA debe identificar correctamente la norma, explicar que se trata de la ley de creación del Círculo y, cuando se requiera el articulado literal, remitir a la fuente oficial de la Legislatura. Fuente oficial de referencia: Diario de Sesiones de la Honorable Legislatura de Tucumán, donde se registra el Proyecto N° 247-PL-18 como modificación de la Ley N° 6333 — Creación del Círculo de Legisladores de la Provincia de Tucumán.\n\nFuente documental:\nLey Provincial Nº 6.333 — Creación del Círculo de Legisladores de la Provincia de Tucumán"
+  },
+  {
+    "n": 5,
+    "pregunta": "¿Cuál es el nombre completo de la institución?",
+    "estado": "aceptada",
+    "confianza": 0.55,
+    "modulos_rag": [
+      "oficial"
+    ],
+    "modulo_prioritario": "oficial",
+    "requiere_fuente_externa": false,
+    "respuesta": "CÍRCULO IA\n\nSegún la documentación institucional disponible:\n\nLa institución fue reconocida mediante el Decreto Nº 2.149, de fecha 2 de noviembre de 1982, referido a la Asociación Civil Círculo de Ex Legisladores Provinciales de Tucumán. Este documento constituye una fuente oficial para responder sobre el origen institucional.\n\nFuente documental:\nCreación y reconocimiento institucional"
+  },
+  {
+    "n": 6,
+    "pregunta": "¿Dónde funciona actualmente el Círculo de Legisladores?",
+    "estado": "aceptada",
+    "confianza": 0.65,
+    "modulos_rag": [
+      "oficial"
+    ],
+    "modulo_prioritario": "oficial",
+    "requiere_fuente_externa": false,
+    "respuesta": "CÍRCULO IA\n\nSegún la documentación institucional disponible:\n\nLa Ley Provincial Nº 6.333 es la norma identificada por la Honorable Legislatura de Tucumán como 'Creación del Círculo de Legisladores de la Provincia de Tucumán'. La propia Legislatura registra proyectos posteriores destinados a modificar esta ley. Para evitar inventar o atribuir artículos no verificados, CÍRCULO IA debe identificar correctamente la norma, explicar que se trata de la ley de creación del Círculo y, cuando se requiera el articulado literal, remitir a la fuente oficial de la Legislatura. Fuente oficial de referencia: Diario de Sesiones de la Honorable Legislatura de Tucumán, donde se registra el Proyecto N° 247-PL-18 como modificación de la Ley N° 6333 — Creación del Círculo de Legisladores de la Provincia de Tucumán.\n\nFuente documental:\nLey Provincial Nº 6.333 — Creación del Círculo de Legisladores de la Provincia de Tucumán"
+  },
+  {
+    "n": 7,
+    "pregunta": "¿Cuál es la dirección institucional del Círculo?",
+    "estado": "aceptada",
+    "confianza": 0.55,
+    "modulos_rag": [
+      "oficial"
+    ],
+    "modulo_prioritario": "oficial",
+    "requiere_fuente_externa": false,
+    "respuesta": "CÍRCULO IA\n\nLa sede del Círculo de Legisladores de Tucumán se encuentra en San Lorenzo 247, San Miguel de Tucumán. Correo electrónico institucional: circulodelegis@outlook.com.\n\nFuente documental:\nUbicación y contacto institucional"
+  },
+  {
+    "n": 8,
+    "pregunta": "¿Quién es actualmente el presidente del Círculo de Legisladores?",
+    "estado": "aceptada",
+    "confianza": 0.65,
+    "modulos_rag": [
+      "oficial"
+    ],
+    "modulo_prioritario": "oficial",
+    "requiere_fuente_externa": false,
+    "respuesta": "CÍRCULO IA\n\nSegún la documentación institucional disponible:\n\nActualmente, al frente del Círculo de Legisladores de Tucumán están: Presidente: José Alberto Vitar. Vicepresidente: Silvia Perla Rojkes. Secretario: Alejandro Carlos Sangenis. Prosecretario: Eudoro Domingo Araoz. Tesorero: Rodolfo Antonio Succar. Protesorero: Alberto Rafael Darnay. Vocales titulares: Mario Cristian Saracho, Jorge Atilio Mendía y Héctor Hugo Muroni. Vocales suplentes: Beatriz Luisa Ávila, Irene Graciela Medina y Miguel Ángel Brito. Junta de Fiscalización: Aída Nélida Amado de Leito y José Pastor Elías Medina como titulares; Ana M. Alderete de Astorga y Mercedes Josefina López Ascarate como suplentes.\n\nFuente documental:\nAutoridades"
+  },
+  {
+    "n": 9,
+    "pregunta": "¿Quién ocupa la vicepresidencia?",
+    "estado": "aceptada",
+    "confianza": 0.52,
+    "modulos_rag": [
+      "oficial"
+    ],
+    "modulo_prioritario": "oficial",
+    "requiere_fuente_externa": false,
+    "respuesta": "CÍRCULO IA\n\nSegún la documentación institucional disponible:\n\nEl Círculo de Legisladores de Tucumán es una institución histórica y documental vinculada con la memoria legislativa provincial. Reúne a legisladores provinciales en ejercicio y ex legisladores con mandato cumplido, y preserva y difunde documentación, publicaciones y memoria institucional.\n\nFuente documental:\nQuiénes somos"
+  },
+  {
+    "n": 10,
+    "pregunta": "¿Cómo está conformada la estructura de autoridades del Círculo?",
+    "estado": "aceptada",
+    "confianza": 0.55,
+    "modulos_rag": [
+      "oficial",
+      "bibliografico"
+    ],
+    "modulo_prioritario": "oficial",
+    "requiere_fuente_externa": false,
+    "respuesta": "CÍRCULO IA\n\nSegún la documentación institucional disponible:\n\nActualmente, al frente del Círculo de Legisladores de Tucumán están: Presidente: José Alberto Vitar. Vicepresidente: Silvia Perla Rojkes. Secretario: Alejandro Carlos Sangenis. Prosecretario: Eudoro Domingo Araoz. Tesorero: Rodolfo Antonio Succar. Protesorero: Alberto Rafael Darnay. Vocales titulares: Mario Cristian Saracho, Jorge Atilio Mendía y Héctor Hugo Muroni. Vocales suplentes: Beatriz Luisa Ávila, Irene Graciela Medina y Miguel Ángel Brito. Junta de Fiscalización: Aída Nélida Amado de Leito y José Pastor Elías Medina como titulares; Ana M. Alderete de Astorga y Mercedes Josefina López Ascarate como suplentes.\n\nFuente documental:\nAutoridades"
+  },
+  {
+    "n": 11,
+    "pregunta": "¿Cuál es la historia del Círculo de Legisladores de Tucumán?",
+    "estado": "aceptada",
+    "confianza": 0.65,
+    "modulos_rag": [
+      "oficial",
+      "bibliografico"
+    ],
+    "modulo_prioritario": "oficial",
+    "requiere_fuente_externa": false,
+    "respuesta": "CÍRCULO IA\n\nEl Círculo de Legisladores de Tucumán conserva y difunde la memoria vinculada con la actividad legislativa provincial y con quienes ejercieron funciones legislativas.\n\nFuente documental:\nHistoria legislativa"
+  },
+  {
+    "n": 12,
+    "pregunta": "¿Qué importancia tiene el Círculo para la historia legislativa de Tucumán?",
+    "estado": "aceptada",
+    "confianza": 0.71,
+    "modulos_rag": [
+      "oficial",
+      "bibliografico"
+    ],
+    "modulo_prioritario": "oficial",
+    "requiere_fuente_externa": false,
+    "respuesta": "CÍRCULO IA\n\nSegún la documentación institucional disponible:\n\nEl Círculo de Legisladores de Tucumán conserva y difunde la memoria vinculada con la actividad legislativa provincial y con quienes ejercieron funciones legislativas.\n\nFuente documental:\nHistoria legislativa"
+  },
+  {
+    "n": 13,
+    "pregunta": "¿Qué documentación histórica conserva el Círculo?",
+    "estado": "aceptada",
+    "confianza": 0.58,
+    "modulos_rag": [
+      "oficial",
+      "bibliografico"
+    ],
+    "modulo_prioritario": "oficial",
+    "requiere_fuente_externa": false,
+    "respuesta": "CÍRCULO IA\n\nSegún la documentación institucional disponible:\n\nLa Ley Provincial Nº 6.333 es la norma identificada por la Honorable Legislatura de Tucumán como 'Creación del Círculo de Legisladores de la Provincia de Tucumán'. La propia Legislatura registra proyectos posteriores destinados a modificar esta ley. Para evitar inventar o atribuir artículos no verificados, CÍRCULO IA debe identificar correctamente la norma, explicar que se trata de la ley de creación del Círculo y, cuando se requiera el articulado literal, remitir a la fuente oficial de la Legislatura. Fuente oficial de referencia: Diario de Sesiones de la Honorable Legislatura de Tucumán, donde se registra el Proyecto N° 247-PL-18 como modificación de la Ley N° 6333 — Creación del Círculo de Legisladores de la Provincia de Tucumán.\n\nFuente documental:\nLey Provincial Nº 6.333 — Creación del Círculo de Legisladores de la Provincia de Tucumán"
+  },
+  {
+    "n": 14,
+    "pregunta": "¿Qué importancia tiene su patrimonio documental?",
+    "estado": "aceptada",
+    "confianza": 0.55,
+    "modulos_rag": [
+      "oficial"
+    ],
+    "modulo_prioritario": "oficial",
+    "requiere_fuente_externa": false,
+    "respuesta": "CÍRCULO IA\n\nSegún la documentación institucional disponible:\n\nEl patrimonio documental comprende documentos y materiales históricos vinculados con la actividad legislativa y la trayectoria institucional.\n\nFuente documental:\nPatrimonio documental"
+  },
+  {
+    "n": 15,
+    "pregunta": "¿Qué función cumple la biblioteca del Círculo?",
+    "estado": "aceptada",
+    "confianza": 0.55,
+    "modulos_rag": [
+      "oficial"
+    ],
+    "modulo_prioritario": "oficial",
+    "requiere_fuente_externa": false,
+    "respuesta": "CÍRCULO IA\n\nSegún la documentación institucional disponible:\n\nLa institución cuenta con fondos bibliográficos y documentales vinculados con la historia legislativa y provincial.\n\nFuente documental:\nBiblioteca"
+  },
+  {
+    "n": 16,
+    "pregunta": "¿Qué tipo de materiales pueden encontrarse en la biblioteca?",
+    "estado": "aceptada",
+    "confianza": 0.55,
+    "modulos_rag": [
+      "oficial"
+    ],
+    "modulo_prioritario": "oficial",
+    "requiere_fuente_externa": false,
+    "respuesta": "CÍRCULO IA\n\nSegún la documentación institucional disponible:\n\nLa institución cuenta con fondos bibliográficos y documentales vinculados con la historia legislativa y provincial.\n\nFuente documental:\nBiblioteca"
+  },
+  {
+    "n": 17,
+    "pregunta": "¿Qué publicaciones ha realizado el Círculo?",
+    "estado": "aceptada",
+    "confianza": 0.55,
+    "modulos_rag": [
+      "oficial"
+    ],
+    "modulo_prioritario": "oficial",
+    "requiere_fuente_externa": false,
+    "respuesta": "CÍRCULO IA\n\nSegún la documentación institucional disponible:\n\nPublicaciones, trabajos y materiales producidos por la institución.\n\nFuente documental:\nPublicaciones"
+  },
+  {
+    "n": 18,
+    "pregunta": "¿Qué relación existe entre la biblioteca y la preservación de la memoria legislativa?",
+    "estado": "aceptada",
+    "confianza": 0.63,
+    "modulos_rag": [
+      "oficial"
+    ],
+    "modulo_prioritario": "oficial",
+    "requiere_fuente_externa": false,
+    "respuesta": "CÍRCULO IA\n\nSegún la documentación institucional disponible:\n\nEl Círculo de Legisladores de Tucumán conserva y difunde la memoria vinculada con la actividad legislativa provincial y con quienes ejercieron funciones legislativas.\n\nFuente documental:\nHistoria legislativa"
+  },
+  {
+    "n": 19,
+    "pregunta": "¿Por qué puede considerarse al Círculo un espacio de conservación de memoria institucional?",
+    "estado": "aceptada",
+    "confianza": 0.63,
+    "modulos_rag": [
+      "oficial"
+    ],
+    "modulo_prioritario": "oficial",
+    "requiere_fuente_externa": false,
+    "respuesta": "CÍRCULO IA\n\nSegún la documentación institucional disponible:\n\nLa misión institucional del Círculo de Legisladores de Tucumán es preservar, organizar y difundir la memoria legislativa provincial, fortalecer el vínculo entre legisladores y ex legisladores y facilitar el acceso al patrimonio histórico y documental de la institución.\n\nFuente documental:\nMisión institucional"
+  },
+  {
+    "n": 20,
+    "pregunta": "¿Qué actividades desarrolla el Círculo relacionadas con la cultura y la historia?",
+    "estado": "aceptada",
+    "confianza": 0.63,
+    "modulos_rag": [
+      "oficial",
+      "bibliografico"
+    ],
+    "modulo_prioritario": "oficial",
+    "requiere_fuente_externa": false,
+    "respuesta": "CÍRCULO IA\n\nSegún la documentación institucional disponible:\n\nEl Círculo de Legisladores de Tucumán conserva y difunde la memoria vinculada con la actividad legislativa provincial y con quienes ejercieron funciones legislativas.\n\nFuente documental:\nHistoria legislativa"
+  },
+  {
+    "n": 21,
+    "pregunta": "¿Qué relación existe entre la creación del Círculo en 1982 y su función actual?",
+    "estado": "aceptada",
+    "confianza": 0.55,
+    "modulos_rag": [
+      "oficial"
+    ],
+    "modulo_prioritario": "oficial",
+    "requiere_fuente_externa": false,
+    "respuesta": "CÍRCULO IA\n\nSegún la documentación institucional disponible:\n\nLa Ley Provincial Nº 6.333 es la norma identificada por la Honorable Legislatura de Tucumán como 'Creación del Círculo de Legisladores de la Provincia de Tucumán'. La propia Legislatura registra proyectos posteriores destinados a modificar esta ley. Para evitar inventar o atribuir artículos no verificados, CÍRCULO IA debe identificar correctamente la norma, explicar que se trata de la ley de creación del Círculo y, cuando se requiera el articulado literal, remitir a la fuente oficial de la Legislatura. Fuente oficial de referencia: Diario de Sesiones de la Honorable Legislatura de Tucumán, donde se registra el Proyecto N° 247-PL-18 como modificación de la Ley N° 6333 — Creación del Círculo de Legisladores de la Provincia de Tucumán.\n\nFuente documental:\nLey Provincial Nº 6.333 — Creación del Círculo de Legisladores de la Provincia de Tucumán"
+  },
+  {
+    "n": 22,
+    "pregunta": "¿Cómo contribuye el Círculo a conservar la memoria de quienes integraron la Legislatura?",
+    "estado": "aceptada",
+    "confianza": 0.55,
+    "modulos_rag": [
+      "oficial"
+    ],
+    "modulo_prioritario": "oficial",
+    "requiere_fuente_externa": false,
+    "respuesta": "CÍRCULO IA\n\nSegún la documentación institucional disponible:\n\nLa Ley Provincial Nº 6.333 es la norma identificada por la Honorable Legislatura de Tucumán como 'Creación del Círculo de Legisladores de la Provincia de Tucumán'. La propia Legislatura registra proyectos posteriores destinados a modificar esta ley. Para evitar inventar o atribuir artículos no verificados, CÍRCULO IA debe identificar correctamente la norma, explicar que se trata de la ley de creación del Círculo y, cuando se requiera el articulado literal, remitir a la fuente oficial de la Legislatura. Fuente oficial de referencia: Diario de Sesiones de la Honorable Legislatura de Tucumán, donde se registra el Proyecto N° 247-PL-18 como modificación de la Ley N° 6333 — Creación del Círculo de Legisladores de la Provincia de Tucumán.\n\nFuente documental:\nLey Provincial Nº 6.333 — Creación del Círculo de Legisladores de la Provincia de Tucumán"
+  },
+  {
+    "n": 23,
+    "pregunta": "¿Qué relación hay entre las autoridades actuales y la continuidad institucional del Círculo?",
+    "estado": "aceptada",
+    "confianza": 0.63,
+    "modulos_rag": [
+      "oficial",
+      "bibliografico"
+    ],
+    "modulo_prioritario": "oficial",
+    "requiere_fuente_externa": false,
+    "respuesta": "CÍRCULO IA\n\nSegún la documentación institucional disponible:\n\nActualmente, al frente del Círculo de Legisladores de Tucumán están: Presidente: José Alberto Vitar. Vicepresidente: Silvia Perla Rojkes. Secretario: Alejandro Carlos Sangenis. Prosecretario: Eudoro Domingo Araoz. Tesorero: Rodolfo Antonio Succar. Protesorero: Alberto Rafael Darnay. Vocales titulares: Mario Cristian Saracho, Jorge Atilio Mendía y Héctor Hugo Muroni. Vocales suplentes: Beatriz Luisa Ávila, Irene Graciela Medina y Miguel Ángel Brito. Junta de Fiscalización: Aída Nélida Amado de Leito y José Pastor Elías Medina como titulares; Ana M. Alderete de Astorga y Mercedes Josefina López Ascarate como suplentes.\n\nFuente documental:\nAutoridades"
+  },
+  {
+    "n": 24,
+    "pregunta": "¿Cómo se relacionan la biblioteca, las publicaciones y el patrimonio documental?",
+    "estado": "aceptada",
+    "confianza": 0.71,
+    "modulos_rag": [
+      "oficial"
+    ],
+    "modulo_prioritario": "oficial",
+    "requiere_fuente_externa": false,
+    "respuesta": "CÍRCULO IA\n\nSegún la documentación institucional disponible:\n\nEl patrimonio documental comprende documentos y materiales históricos vinculados con la actividad legislativa y la trayectoria institucional.\n\nFuente documental:\nPatrimonio documental"
+  },
+  {
+    "n": 25,
+    "pregunta": "¿Por qué la documentación histórica del Círculo puede ser relevante para investigadores?",
+    "estado": "aceptada",
+    "confianza": 0.64,
+    "modulos_rag": [
+      "oficial",
+      "bibliografico"
+    ],
+    "modulo_prioritario": "oficial",
+    "requiere_fuente_externa": false,
+    "respuesta": "CÍRCULO IA\n\nSegún la documentación institucional disponible:\n\nLa Ley Provincial Nº 6.333 es la norma identificada por la Honorable Legislatura de Tucumán como 'Creación del Círculo de Legisladores de la Provincia de Tucumán'. La propia Legislatura registra proyectos posteriores destinados a modificar esta ley. Para evitar inventar o atribuir artículos no verificados, CÍRCULO IA debe identificar correctamente la norma, explicar que se trata de la ley de creación del Círculo y, cuando se requiera el articulado literal, remitir a la fuente oficial de la Legislatura. Fuente oficial de referencia: Diario de Sesiones de la Honorable Legislatura de Tucumán, donde se registra el Proyecto N° 247-PL-18 como modificación de la Ley N° 6333 — Creación del Círculo de Legisladores de la Provincia de Tucumán.\n\nFuente documental:\nLey Provincial Nº 6.333 — Creación del Círculo de Legisladores de la Provincia de Tucumán"
+  },
+  {
+    "n": 26,
+    "pregunta": "¿Qué relación tiene el Círculo de Legisladores de Tucumán con otras instituciones similares de Argentina?",
+    "estado": "aceptada",
+    "confianza": 0.65,
+    "modulos_rag": [
+      "web"
+    ],
+    "modulo_prioritario": "web",
+    "requiere_fuente_externa": true,
+    "respuesta": null
+  },
+  {
+    "n": 27,
+    "pregunta": "¿Qué función cumplen los círculos de legisladores o ex legisladores en otros lugares del país?",
+    "estado": "aceptada",
+    "confianza": 0.65,
+    "modulos_rag": [
+      "web"
+    ],
+    "modulo_prioritario": "web",
+    "requiere_fuente_externa": true,
+    "respuesta": null
+  },
+  {
+    "n": 28,
+    "pregunta": "¿Qué información histórica externa podría utilizarse para contextualizar la creación del Círculo de Tucumán?",
+    "estado": "aceptada",
+    "confianza": 0.63,
+    "modulos_rag": [
+      "oficial",
+      "web"
+    ],
+    "modulo_prioritario": "web",
+    "requiere_fuente_externa": true,
+    "respuesta": null
+  },
+  {
+    "n": 29,
+    "pregunta": "¿Dónde podría consultar un investigador fuentes adicionales sobre la historia legislativa de Tucumán?",
+    "estado": "aceptada",
+    "confianza": 0.71,
+    "modulos_rag": [
+      "bibliografico",
+      "web"
+    ],
+    "modulo_prioritario": "web",
+    "requiere_fuente_externa": true,
+    "respuesta": null
+  },
+  {
+    "n": 30,
+    "pregunta": "¿Qué información sobre el Círculo debería verificarse en fuentes oficiales antes de considerarla definitiva?",
+    "estado": "aceptada",
+    "confianza": 0.52,
+    "modulos_rag": [
+      "web"
+    ],
+    "modulo_prioritario": "web",
+    "requiere_fuente_externa": true,
+    "respuesta": null
+  }
+]
