@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0",
+  "created_at": "2026-12-01",
+  "scope": "CÍRCULO IA institucional; fuentes primarias y publicaciones oficiales sobre identidad, sede, autoridades y normativa de Tucumán.",
+  "note": "Registro documental de esta ejecución. La presencia de una fuente en este archivo no significa que ya esté incorporada al RAG activo. Se diferencia texto oficial consultado, publicación institucional y portal de consulta localizado.",
+  "records": [
+    {
+      "id": "boletin-circulo-asamblea-2026-09-01",
+      "level": "N1",
+      "title": "Convocatoria a Asamblea Ordinaria y Extraordinaria del Círculo de Legisladores de la Provincia de Tucumán",
+      "issuing_body": "Boletín Oficial de la Provincia de Tucumán; aviso de la Comisión Directiva",
+      "url": "https://boletin.tucuman.gov.ar/Aviso/Detalle/621451/1?Q=CfDJ8CN4-1GkRtxHooH-nrkUbEyH2jfUWTudoS8iwoHah9GT6ixSt5g9GV5J14tzCN9miVk3sm34jKvxbePQzIoaRggq2piR105TWtjR0YERdD1dkTJgNRfskv5_sYg2DbrVNq9faKitRa1Zr2J2Ll0FTdXsvRzBGpR3t_iu1yRRE8ut_flh6_qOXH1jubkKrtP3zw",
+      "source_type": "publicacion_oficial",
+      "publication_date": "2026-09-01",
+      "consulted_at": "2026-12-01",
+      "verification_status": "aviso_oficial_consultado",
+      "locator": "Boletín n.º 31.273, aviso n.º 274.466; convocatoria para el 04/09/2026, 10:00; local indicado en Batalla de San Lorenzo n.º 247, San Miguel de Tucumán.",
+      "supports": "La publicación oficial del 01/09/2026 ubica el local del Círculo en Batalla de San Lorenzo 247 al convocar su asamblea.",
+      "limitations": "Acredita la dirección consignada en esa publicación y fecha; no es una certificación registral de que no haya existido un cambio posterior."
+    },
+    {
+      "id": "circulo-ia-sitio-institucional-sede-contacto-2026-11-27",
+      "level": "N1",
+      "title": "Sitio institucional CÍRCULO IA — portada, consultas y comunicación",
+      "issuing_body": "Círculo de Legisladores de Tucumán / publicación institucional CÍRCULO IA",
+      "url": "https://iacirculo.vercel.app/",
+      "source_type": "sitio_institucional_primera_parte",
+      "consulted_at": "2026-12-01",
+      "verification_status": "respuesta_http_200; contenido_publicado_consultado",
+      "locator": "Portada y bloque «Consultas y comunicación»; cabecera HTTP Last-Modified: 27/11/2026.",
+      "supports": "La versión publicada del sitio indica sede en San Lorenzo n.º 247, San Miguel de Tucumán; correo circulodelegis@outlook.com y teléfono 381-433-2248.",
+      "limitations": "Es una publicación institucional de primera parte y evidencia del contenido web vigente al momento de consulta; no sustituye una constancia registral o una comunicación formal posterior."
+    },
+    {
+      "id": "boletin-circulo-calendario-electoral-2026-09-18",
+      "level": "N1",
+      "title": "Convocatoria y calendario electoral del Círculo de Legisladores de la Provincia de Tucumán",
+      "issuing_body": "Boletín Oficial de la Provincia de Tucumán; Junta Electoral del Círculo",
+      "url": "https://boletin.tucuman.gov.ar/Aviso/Detalle/622306/1?Q=CfDJ8JbTxZ4ciudHtAyXImrB_oxL6CmIDTJ-W-9Vajgo5bG8khD1Pt-oVnVy4HYxAtCZM0VJiqudFuWWfmNRZxzM0BYUupTnyEKM3Gqe8OhjLKSmHi7lVIYRCBH2V-YmwP4bacQnO9ffRtBu0CyT_VBro8RNnaHGDYb8L-yC5W-zVlPcB-j2WwkQmx7xRF9VyOXpoQ",
+      "source_type": "publicacion_oficial",
+      "publication_date": "2026-09-18",
+      "consulted_at": "2026-12-01",
+      "verification_status": "aviso_oficial_consultado",
+      "locator": "Boletín n.º 31.286, aviso n.º 274.769; calendario electoral con votación prevista para el 29/09/2026; firmas de Adela Estofan de Terraf, Eudoro Araoz y Próspero Barrionuevo.",
+      "supports": "Acredita la publicación de un calendario electoral y la composición de la Junta Electoral firmante en septiembre de 2026.",
+      "limitations": "No publica el resultado de la elección ni acredita por sí sola quiénes asumieron como autoridades después del proceso."
+    },
+    {
+      "id": "diario-sesiones-2021-247-pl-18-ley-6333",
+      "level": "N1",
+      "title": "Diario de Sesiones de la Honorable Legislatura, 25 de marzo de 2021",
+      "issuing_body": "Honorable Legislatura de Tucumán",
+      "url": "https://legislaturadetucuman.gob.ar/pdfs/sesiones/diariosesion/2021-03-25.pdf#page=118",
+      "source_type": "documento_parlamentario_primario",
+      "publication_date": "2021-03-25",
+      "consulted_at": "2026-12-01",
+      "verification_status": "pasaje_consultado",
+      "locator": "Página impresa 224; proyecto 247-PL-18, asunto entrado II-20.",
+      "supports": "El Diario identifica el proyecto como modificación de la Ley 6333 y denomina a esta «Creación del Círculo de Legisladores de la Provincia de Tucumán».",
+      "limitations": "El asiento del proyecto no contiene el articulado íntegro de la Ley 6333 ni demuestra que la modificación propuesta haya sido sancionada."
+    },
+    {
+      "id": "registro-oficial-leyes-decretos-tucuman-portal",
+      "level": "N1",
+      "title": "Registro Oficial de Leyes y Decretos — Gobierno de Tucumán",
+      "issuing_body": "Secretaría General de la Gobernación, Gobierno de Tucumán",
+      "url": "https://leyesydecretostucuman.gob.ar/",
+      "source_type": "registro_oficial",
+      "consulted_at": "2026-12-01",
+      "verification_status": "portal_oficial_localizado; consulta_especifica_pendiente",
+      "locator": "Portal de consulta de normas; búsqueda por número de ley, decreto y año.",
+      "supports": "Canal oficial para localizar y verificar normas provinciales.",
+      "limitations": "En esta ejecución no se recuperó el asiento específico ni el texto íntegro de la Ley 6333 o del Decreto 2149."
+    },
+    {
+      "id": "constitucion-tucuman-2006-texto-oficial",
+      "level": "N1",
+      "title": "Constitución de la Provincia de Tucumán",
+      "issuing_body": "Gobierno de Tucumán / Honorable Legislatura",
+      "url": "https://leyesydecretostucuman.gob.ar/uploads/leyes_decretos/pdf_files/leyes/L-0-06062006.pdf",
+      "source_type": "normativa_primaria",
+      "consulted_at": "2026-12-01",
+      "verification_status": "texto_oficial_localizado; no_se_auditó_consolidación_completa",
+      "locator": "Art. 44, Sección III, Capítulo Primero, Poder Legislativo.",
+      "supports": "Texto constitucional provincial publicado en 2006.",
+      "limitations": "No se verificó en esta ejecución la totalidad de las reformas posteriores ni se elaboró un texto consolidado."
+    },
+    {
+      "id": "ley-8240-digesto-2009-ley-6333",
+      "level": "N1",
+      "title": "Ley Provincial 8240 — Digesto Jurídico de Tucumán",
+      "issuing_body": "Honorable Legislatura de Tucumán / Gobierno de Tucumán",
+      "url": "https://leyesydecretostucuman.gob.ar/uploads/leyes_decretos/pdf_files/leyes/L-8240-30122009.pdf",
+      "source_type": "normativa_primaria",
+      "publication_date": "2009-12-30",
+      "consulted_at": "2026-12-01",
+      "verification_status": "texto_consultado_con_alcance_historico",
+      "locator": "Art. 4 y Anexo III; nómina de leyes y normas generales vigentes.",
+      "supports": "La Ley 6333 figura en la nómina de normas incluida en el digesto de 2009.",
+      "limitations": "No acredita por sí sola la vigencia, modificaciones o texto consolidado de la Ley 6333 al 01/12/2026."
+    }
+  ],
+  "pending_primary_sources": [
+    {
+      "subject": "Ley Provincial 6333 — texto íntegro y modificaciones",
+      "required_evidence": "Copia oficial del texto, actos modificatorios y estado consolidado vigente al 01/12/2026."
+    },
+    {
+      "subject": "Decreto 2149, referido en el corpus como fechado el 02/11/1982",
+      "required_evidence": "Copia del acto, organismo emisor, fecha, objeto, publicación y registro oficial."
+    },
+    {
+      "subject": "Fecha institucional 24/10/1991",
+      "required_evidence": "Acta constitutiva, estatuto, resolución o constancia registral primaria que permita determinar qué hecho institucional representa esa fecha."
+    },
+    {
+      "subject": "Autoridades posteriores al calendario electoral de septiembre de 2026",
+      "required_evidence": "Acta de escrutinio, proclamación, asunción o publicación institucional posterior al proceso electoral."
+    },
+    {
+      "subject": "Domicilio registral vigente",
+      "required_evidence": "Constancia institucional o registral posterior que confirme que no hubo cambios después de las publicaciones de 2026 consultadas."
+    }
+  ]
+}
